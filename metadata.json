@@ -1,0 +1,6 @@
+{
+  "name": "Greflix - Movie Streaming App",
+  "description": "Stream trending movies, manage watchlists, download offline, and discover films with AI recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
